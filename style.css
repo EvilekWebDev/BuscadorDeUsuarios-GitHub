@@ -1,0 +1,294 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Syne:wght@400..800&display=swap");
+:root {
+  --bg: #0a0a0f;
+  --surface: #111118;
+  --surface2: #16161f;
+  --border: #ffffff0f;
+  --border2: #ffffff18;
+  --text: #e8e8f0;
+  --muted: #666680;
+  --accent: #7affb2;
+  --accent2: #00d4ff;
+  --accent3: #ff6b6b;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Syne", sans-serif;
+  --radius: 14px;
+  --radius-sm: 8px;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: 0.2s ease-in;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  background-image: radial-gradient(
+    circle,
+    #171717df 0%,
+    #111118e9 50%,
+    #16161f 100%
+  );
+}
+
+.header-container {
+  background-color: var(--surface);
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h1 {
+    color: #7affb2;
+    font-family: var(--font-mono);
+    font-size: 20px;
+    font-weight: 300;
+    margin-left: 80px;
+
+    .logo-icon {
+      color: var(--accent);
+      font-size: 26px;
+    }
+    span {
+      color: #575555;
+      margin-right: 4px;
+      text-transform: lowercase;
+    }
+  }
+}
+
+.header-container nav ul a {
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  margin-left: 30px;
+  color: #ffff;
+  padding: 4px 10px;
+
+  &:hover {
+    background-color: #57555561;
+    border-radius: 10px;
+  }
+}
+.main {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+.main .conteudo-main {
+  margin-top: 200px;
+  width: 650px;
+  .main-paragarfo1 {
+    color: var(--accent);
+    font-size: 16px;
+    margin-bottom: 8px;
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+  }
+  .main-paragarfo2 {
+    font-size: 18px;
+    margin-bottom: 50px;
+    font-family: var(--font-sans);
+    color: var(--muted);
+  }
+  h2 {
+    font-size: 80px;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    color: #fff;
+    span {
+      color: transparent;
+      background-image: #2a7b9b;
+      background: linear-gradient(
+        2deg,
+        rgba(42, 123, 155, 1) 0%,
+        rgba(87, 199, 133, 1) 50%,
+        rgba(237, 221, 83, 1) 100%
+      );
+      background-clip: text;
+    }
+  }
+}
+.buscar {
+  span {
+    color: #525454;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    position: relative;
+    left: 129px;
+    z-index: 1;
+    font-weight: 800;
+  }
+  #Input-Buscar {
+    width: 600px;
+    height: 50px;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    padding: 10px 0 10px 130px;
+    border-radius: 8px;
+    border: 1px solid rgb(79, 78, 78);
+    background-color: #16161f;
+    color: #ffff;
+    position: relative;
+    outline-width: 0.1px;
+    outline-color: var(--accent);
+  }
+  #Butao-Buscar {
+    position: relative;
+    top: 2px;
+    right: 155px;
+    width: 150px;
+    height: 48px;
+    font-family: var(--font-mono);
+    font-weight: 900;
+    background-image: linear-gradient(
+      2deg,
+      rgba(42, 123, 155, 1) 0%,
+      rgba(87, 199, 133, 1) 50%,
+      rgba(237, 221, 83, 1) 100%
+    );
+    font-size: 14px;
+    border-radius: 0px 9px 9px 0px;
+    border: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  .input-vazio {
+    color: var(--accent3);
+    font-family: var(--font-mono);
+    margin-top: 20px;
+    display: none;
+  }
+}
+.buscar #Butao-Buscar:hover{
+    letter-spacing: 1.3px;
+    width: 159px;
+}
+.hero-container{
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+}
+.hero-container .hero-box{
+  background-color: #16161f;
+  border-radius: 9px;
+  border: 1px solid var(--muted);
+}
+
+.hero-container .hero-box .hero-heder{
+  padding: 10px;
+  width: 100%;
+  align-items: center;
+  position: relative;
+  display: flex;
+  border-bottom: 1px solid #2a7b9b;
+
+  .User-foto{
+    width: 90px;
+    border-radius: 50%;
+    margin: 10px;
+  }
+  .user-name{
+    position: relative;
+    right: 66px;
+    color: #fff;
+    font-size: 24px;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    text-transform: capitalize;
+  }
+  .user-arroba{
+    color: var(--accent);
+    font-size: 15px;
+    position: relative;
+    font-weight: 700;
+    left: 12px;
+    bottom: 35px;
+  }
+  .butao-perfil{
+    width: 130px;
+    height: 40px;
+    border: 1px solid var(--accent2);
+    border-radius: 9px;
+    background-color: transparent;
+    color: var(--accent2);
+    font-family: var(--font-mono);
+    cursor: pointer;
+    &:hover{
+      background-color: #00d5ff3d;
+    }
+  }
+}
+.hero-container .hero-box .hero-status{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  text-align: center;
+  border-bottom: 1px solid #00d4ff;
+  .status{
+    margin: 10px;
+    padding: 20px;
+    .Valor{
+      font-size: 35px;
+      font-family: var(--font-mono);
+    }
+    p{
+      font-family: var(--font-mono);
+      color: #fff;
+      margin-top: 20px;
+      font-weight: 100;
+    }
+  }
+}
+.hero-container .hero-box .repositorios{
+  h3{
+    color: #636363;
+    font-family: var(--font-mono);
+    font-size: 17px;
+    margin: 17px 0 20px 40px;
+  }
+}
+.hero-container .hero-box .repositorios .repos{
+  display: grid;
+  grid-template-columns: auto auto;
+  padding: 20px;
+
+
+  .repo-card{
+    background-color: var(--bg);
+    border: 1px solid var(--muted);
+    border-radius: 9px;
+    margin: 10px;
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    padding: 30px;;
+
+
+    &:hover{
+      border: 1px solid var(--accent);
+     box-shadow: rgba(3, 70, 20, 0.25) 0px 54px 55px, rgba(7, 186, 16, 0.12) 0px -12px 30px, rgba(9, 149, 1, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(5, 141, 32, 0.09) 0px -3px 5px;
+    }
+
+    .repo-desc{
+      margin-top: 20px;
+      color: #525454;
+      font-size: 16px;
+      font-family: var(--font-mono);
+    }
+    .repo-name{
+      font-size: 20px;
+      text-transform: capitalize;
+      color: #fff;
+      display: block;
+      margin-bottom: 20px;
+    }
+
+
+  }
+}
